@@ -85,3 +85,7 @@ A robust, end-to-end financial analytics solution that automates the ingestion, 
 ├── images/                    # Dashboard and architecture images
 ├── powerbi/                   # PBIX files and configs
 └── README.md
+
+## 👥 Contributors
+- [Sanjaykumar](https://github.com/EMSanjaykumar)
+- [Benedict William Raj](https://github.com/benedictxwilliamxraj)
